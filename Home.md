@@ -1,1 +1,1 @@
-Welcome to the Aehnlich wiki!
+## Welcome to the Ähnlich wiki!
