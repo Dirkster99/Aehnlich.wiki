@@ -15,4 +15,5 @@ The heart of the application is implemented in the **AehnlichLib** and **Aehnlic
 
 - **FsDataLib** implements a wrapper for all types of information being retrieved from the Windows file system. This wrapper is placed here to enable unit tests via mock-ups and enable diffs on similar structures (eg. table structures in 2 SQL databases)
 
-- See also [[Aehnlich]] to understand how this part of demo is tight into the final product.
+### See Also
+[[Aehnlich]] to understand how this part of demo is tight into the final product.
