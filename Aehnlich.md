@@ -25,4 +25,4 @@ The heart of the application is implemented in the **AehnlichLib** and **Aehnlic
 
 - The libraries under **AvalonDock**, **App Theming**, and **Components** give an overview on the libraries that are necessary to implement the document handling, theming, and other modern UI candy.
 
-- The components on the right side/center below the main application **Aehnlich** are again the same components as we've seen before in AehnlichDirDemo and AehnlichFileDemo. Except they (and their dependencies) are now re-used in a WPF theming context.
+- The components on the right side/center below the main application **Aehnlich** are again the same components as we've seen before in [[AehnlichDirDemo]] and [[AehnlichFileDemo]]. Except they (and their dependencies) are now re-used in a WPF theming context.
